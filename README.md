@@ -15,7 +15,9 @@ GlobalGadgetsDB contains tables, views, triggers, and stored procedures designed
 ---
 
 ## ⚙ Features Included
-- *Tables* for Customers, Products, Orders, and Suppliers  
+- *Tables* for Customers, Products, Orders, and Suppliers
+- *Check constraints* for preventing invalid from been saved
+- *Unique Index* to make sure that no two rows in a table have the same value in one or more columns
 - *Triggers* to prevent invalid updates  and negative stock
 - *Views* for data summaries  
 - *Functions* for quick calculations  
